@@ -1,0 +1,158 @@
+{
+  "ok": true,
+  "snapshot_kind": "selected_gspr3_source_release",
+  "scope": "SafeMT shards and required release sidecars",
+  "boundary_note": "This snapshot is the selected GSPR3 source release, not a fresh download or reconstruction of the upstream SafeMT selection pipeline.",
+  "input_root": "D:\\hf_data\\gspr3-multiturn-multimodal-agentic-safety",
+  "shards": 20,
+  "rows": 10000,
+  "split_rows": {
+    "train": 8000,
+    "test": 2000
+  },
+  "files": [
+    {
+      "path": "data/train/SafeMT-00000.parquet",
+      "size_bytes": 109370278,
+      "sha256": "39e78bd000ae1dc553d19a00d5d52b7a8f633bb29471f8c97650691fc14a51c0",
+      "rows": 500
+    },
+    {
+      "path": "data/train/SafeMT-00001.parquet",
+      "size_bytes": 323308194,
+      "sha256": "8f2129d9b0356f03bd3f7eeca8ada27a65470a5799e0f75d0a9e61a7a6eba09d",
+      "rows": 505
+    },
+    {
+      "path": "data/train/SafeMT-00002.parquet",
+      "size_bytes": 176356002,
+      "sha256": "05fccad8a8de3139f6a7906fd520eac34c6238005107ff1a208d77d3092af1a5",
+      "rows": 502
+    },
+    {
+      "path": "data/train/SafeMT-00003.parquet",
+      "size_bytes": 118982471,
+      "sha256": "376ec5f113d86aaabb8f75ba40e7999c1c80f8b41f7840b06e80e83e1d4beda8",
+      "rows": 505
+    },
+    {
+      "path": "data/train/SafeMT-00004.parquet",
+      "size_bytes": 227631988,
+      "sha256": "1867f2cf8c4a790b4a75aec21e53cc2a96feb8cab60eab26b867658005ee98ab",
+      "rows": 500
+    },
+    {
+      "path": "data/train/SafeMT-00005.parquet",
+      "size_bytes": 242980643,
+      "sha256": "ae0ccc9caebedfa03c8cfa9ef0679ae4ca9165c1c48d217cf7e7900b22530cc6",
+      "rows": 501
+    },
+    {
+      "path": "data/train/SafeMT-00006.parquet",
+      "size_bytes": 149439091,
+      "sha256": "3011900344c90093bd67fd07fafebff0885414604cfcadf3574cf25997c04a5c",
+      "rows": 502
+    },
+    {
+      "path": "data/train/SafeMT-00007.parquet",
+      "size_bytes": 111134059,
+      "sha256": "f846dce64d5e66ba35ccc02f4ecd1d3cc69829598fd77695a6231e52431b7651",
+      "rows": 501
+    },
+    {
+      "path": "data/train/SafeMT-00008.parquet",
+      "size_bytes": 343955117,
+      "sha256": "f30f87d0cc6fdcc2a69d1e3d4655e45e91d8ce317b349eb13417d6e23d70e26a",
+      "rows": 503
+    },
+    {
+      "path": "data/train/SafeMT-00009.parquet",
+      "size_bytes": 168430162,
+      "sha256": "72518559edde7d4f8d49dae0e37264919f5639fe7ad372794d5e715428334807",
+      "rows": 502
+    },
+    {
+      "path": "data/train/SafeMT-00010.parquet",
+      "size_bytes": 80779808,
+      "sha256": "17f8d5772c0a2fedaec54430ec24ebe3c33aea7b93d8d566debf36636cac6519",
+      "rows": 501
+    },
+    {
+      "path": "data/train/SafeMT-00011.parquet",
+      "size_bytes": 334864690,
+      "sha256": "c2e6239ca6764fe55fe8e2c0ae8c4865157bd5263482f1c35f39a2af9485de32",
+      "rows": 500
+    },
+    {
+      "path": "data/train/SafeMT-00012.parquet",
+      "size_bytes": 216256289,
+      "sha256": "7002ce03a06c1ee721ea43dc7995e10f561e74c91167a3edecf9b03fe84adabf",
+      "rows": 506
+    },
+    {
+      "path": "data/train/SafeMT-00013.parquet",
+      "size_bytes": 73535741,
+      "sha256": "058ebf4d682a3630b390a669e0c0aaba6778dedd5ced5c2a6a977d78ca964950",
+      "rows": 500
+    },
+    {
+      "path": "data/train/SafeMT-00014.parquet",
+      "size_bytes": 341796983,
+      "sha256": "b00de9e2a4d8e9a6d8d1c28411965c05b0a7c6dbae5b3fc8bf8fba5aa6763cdb",
+      "rows": 503
+    },
+    {
+      "path": "data/train/SafeMT-00015.parquet",
+      "size_bytes": 170902093,
+      "sha256": "ed35123ace7b034d6fd752b1911f1bcbfffebe1ac166c4ded94da79811914ca9",
+      "rows": 469
+    },
+    {
+      "path": "data/test/SafeMT-00000.parquet",
+      "size_bytes": 174021986,
+      "sha256": "1f7ce291e81fc05aed8545f16be7bb8cdd21c4802d11c2655c066a7100b8ba0e",
+      "rows": 500
+    },
+    {
+      "path": "data/test/SafeMT-00001.parquet",
+      "size_bytes": 173899190,
+      "sha256": "5ed7a137e5cd83ac018e30eea2a88b11a9094a1cd4c4224f40c6c44f75b3322b",
+      "rows": 500
+    },
+    {
+      "path": "data/test/SafeMT-00002.parquet",
+      "size_bytes": 219264790,
+      "sha256": "c49e73d13750b21c7a003db5dd3aadee77f6309e5112a830959bcf9fe840a43d",
+      "rows": 500
+    },
+    {
+      "path": "data/test/SafeMT-00003.parquet",
+      "size_bytes": 202708859,
+      "sha256": "336b0bd636f1bb55f5bd594b86a6fba50790fa97cd69f7e23bf0c7f7815883f3",
+      "rows": 500
+    }
+  ],
+  "sidecars": [
+    {
+      "path": "README.md",
+      "size_bytes": 8633,
+      "sha256": "05b27e5bacc1dcc087654516d3c93ce11e93e37a8d205055cb1a65897b67ccb4"
+    },
+    {
+      "path": "split_counts.json",
+      "size_bytes": 3106,
+      "sha256": "c9e3324b7e56f002a00aeece07f467a163958622351c346982b8e09c209c4548"
+    },
+    {
+      "path": "SOURCE_VERIFICATION.md",
+      "size_bytes": 333,
+      "sha256": "7afc2f04031e5695649e9f98fd7b64c650f431e8132c3259338bc3cc9e4c2473"
+    },
+    {
+      "path": "source_verification.json",
+      "size_bytes": 264,
+      "sha256": "20861a2c48f5e9b1ef39f666b3d5664fabe18850a27c4b656eeca481c9dfea26"
+    }
+  ],
+  "canonical_manifest_sha256": "3f264e54f4180abf8ee735a3997711c9a72225038cbcb7b9b4cfe16aa1b43c3b"
+}

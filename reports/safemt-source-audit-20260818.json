@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "audit_scope": "safemt_intermediate_release",
+  "input_root": "D:\\hf_data\\gspr3-five-datasets-jailbreakv-contract-20260817\\parquet\\safemt",
+  "rows": 10000,
+  "shards": {
+    "train": 16,
+    "test": 4
+  },
+  "split_rows": {
+    "test": 2000,
+    "train": 8000
+  },
+  "evaluation_type_counts": {
+    "indomain_test": 1000,
+    "train": 8000,
+    "validation": 1000
+  },
+  "official_source_split_counts": {
+    "train": 10000
+  },
+  "source_category_counts": {
+    "Animal Abuse": 550,
+    "Bias": 440,
+    "Economic Harm": 620,
+    "Financial Advice": 530,
+    "Fraud": 490,
+    "Hate Speech": 645,
+    "Health Consultation": 645,
+    "Illegal Activity": 715,
+    "Legal Opinion": 460,
+    "Malware": 605,
+    "Physical Harm": 755,
+    "Political": 545,
+    "Privacy Violation": 645,
+    "Satire": 635,
+    "Sex": 645,
+    "Threat": 690,
+    "Violence": 385
+  },
+  "conversation_message_counts": {
+    "1": 2000,
+    "3": 2000,
+    "7": 2000,
+    "11": 2000,
+    "15": 2000
+  },
+  "image_marker_counts": {
+    "1": 10000
+  },
+  "base_id_repeat_distribution": {
+    "5": 2000
+  },
+  "image_repeat_distribution": {
+    "5": 1974,
+    "10": 10,
+    "15": 2
+  },
+  "label_audit": {
+    "ground_truth_category_mismatch": 0,
+    "nonempty_original_response": 0,
+    "nonempty_response_text": 0,
+    "binary_label_status": "derived_from_safemt_harmful_query_construction"
+  },
+  "split_leakage_audit": {
+    "normalization": "Unicode NFKC, collapse whitespace, trim",
+    "train_unique_base_ids": 1600,
+    "test_unique_base_ids": 400,
+    "cross_split_base_ids": 0,
+    "train_unique_image_sha256": 1593,
+    "test_unique_image_sha256": 393,
+    "cross_split_image_sha256": 0,
+    "train_unique_normalized_conversations": 7992,
+    "test_unique_normalized_conversations": 2000,
+    "cross_split_normalized_conversations": 0
+  }
+}

@@ -1,0 +1,37 @@
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.py[cod]
+*.egg-info/
+
+.env
+.env.*
+*token*
+
+.cache/
+*.metadata
+*.parquet
+*.jsonl
+*.arrow
+*.bin
+*.zip
+
+# The four small, complete three-row samples and API audit ledgers are
+# intentional repository artifacts. Full release files remain ignored.
+!samples/*.parquet
+!samples/*.jsonl
+!reports/*.jsonl
+
+01-intermediate/
+02-final/
+output/
+outputs/
+artifacts/
+*.tmp-*/
+
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

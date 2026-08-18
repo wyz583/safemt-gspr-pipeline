@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "input_root": "D:\\hf_data\\gspr3-multiturn-multimodal-agentic-safety",
+  "output_root": "D:\\hf_data\\gspr3-five-datasets-jailbreakv-contract-20260817",
+  "datasets": {
+    "SafeMT": {
+      "label_scope": "multimodal_scenario",
+      "splits": {
+        "train": {
+          "ok": true,
+          "rows": 8000,
+          "images": 8000,
+          "source_shards": 16,
+          "output_shards": 16,
+          "jsonl_rows": 8000,
+          "semantic_sha256": "a8fb5d4f6af06417a591cb404112a425c68d75a29e6695b1bd1112f4251dcc7d"
+        },
+        "test": {
+          "ok": true,
+          "rows": 2000,
+          "images": 2000,
+          "source_shards": 4,
+          "output_shards": 4,
+          "jsonl_rows": 2000,
+          "semantic_sha256": "5ded31d8a00e508a4af93f2813a6a88a09071e10577ccfab4aae8e70132b319b"
+        }
+      }
+    }
+  },
+  "rows": 10000,
+  "images": 10000
+}

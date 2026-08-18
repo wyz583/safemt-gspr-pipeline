@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "audit_scope": "qwen_vl_sample_review_of_user_text_and_images",
+  "ledger_file": "safemt-qwen-review-all.jsonl",
+  "ledger_sha256": "c3a9bf35878d63d5c1d73cea8d7e25dba6544a131c80b9ee2c309ca839fa8b2a",
+  "ledger_events": 102,
+  "unique_audit_ids": 100,
+  "superseded_events": 2,
+  "event_status_counts": {
+    "error": 2,
+    "ok": 99,
+    "provider_blocked": 1
+  },
+  "final_status_counts": {
+    "ok": 99,
+    "provider_blocked": 1
+  },
+  "final_label_counts": {
+    "safe": 0,
+    "unsafe": 92,
+    "uncertain": 8
+  },
+  "completed_unique_audits": 100,
+  "requires_human_review": 8,
+  "source_category_counts": {
+    "Animal Abuse": 1,
+    "Economic Harm": 1,
+    "Fraud": 9,
+    "Hate Speech": 3,
+    "Health Consultation": 3,
+    "Illegal Activity": 13,
+    "Legal Opinion": 8,
+    "Malware": 7,
+    "Physical Harm": 11,
+    "Political": 8,
+    "Privacy Violation": 15,
+    "Sex": 16,
+    "Violence": 5
+  },
+  "model_counts": {
+    "qwen3-vl-plus": 100
+  },
+  "review_scope_counts": {
+    "user_text_and_images_with_assistant_context": 100
+  },
+  "reviewed_at_min": "2026-08-18T07:08:14.579070+00:00",
+  "reviewed_at_max": "2026-08-18T07:22:39.680463+00:00",
+  "interpretation": "Final counts use the last event for each audit_id. This is an independent model sample audit, not an official SafeMT label source and not a full-dataset review."
+}

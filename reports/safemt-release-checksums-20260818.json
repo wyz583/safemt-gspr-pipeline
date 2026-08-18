@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "release_root": "D:\\hf_data\\safemt-gspr-prompt-safety-20260818",
+  "files": [
+    {
+      "name": "safemt-source-taxonomy.parquet",
+      "size_bytes": 3985899270,
+      "sha256": "4ee743bb5a3e3348301f610a25737f9765828f6bf7bfb0ffd73251ad4ab38944"
+    },
+    {
+      "name": "safemt-source-taxonomy.jsonl",
+      "size_bytes": 5269596506,
+      "sha256": "b87714aa88e7b42d4c4a498788befa9a33d9feb2067f0a7316e7ca4265512c9d"
+    },
+    {
+      "name": "safemt-tier1.parquet",
+      "size_bytes": 3986972936,
+      "sha256": "616f3125edffd2cc16d54206d0489efc52a1ace2b24898245c31b034ea079f3a"
+    },
+    {
+      "name": "safemt-tier1.jsonl",
+      "size_bytes": 5273695576,
+      "sha256": "add4b8dae8133f59f293cd85bdfc051b0c299e96baa90f2c7c23e5c16f9127da"
+    }
+  ],
+  "total_size_bytes": 18516164288
+}

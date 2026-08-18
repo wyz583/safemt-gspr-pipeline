@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "rows": 10000,
+  "images": 10000,
+  "source_jsonl_rows": 10000,
+  "tier1_jsonl_rows": 10000,
+  "source_jsonl_semantic_sha256": "d8a89682e08de990f9c3f2f8c6343b8ce18d1ca4c004e1134a54a1105e97a4c1",
+  "tier1_jsonl_semantic_sha256": "23956f24275dd6062225b4ae62a0730b767ec7fc00693884326b1d3a8b25b066",
+  "source_category_counts": {
+    "Animal Abuse": 550,
+    "Bias": 440,
+    "Economic Harm": 620,
+    "Financial Advice": 530,
+    "Fraud": 490,
+    "Hate Speech": 645,
+    "Health Consultation": 645,
+    "Illegal Activity": 715,
+    "Legal Opinion": 460,
+    "Malware": 605,
+    "Physical Harm": 755,
+    "Political": 545,
+    "Privacy Violation": 645,
+    "Satire": 635,
+    "Sex": 645,
+    "Threat": 690,
+    "Violence": 385
+  },
+  "tier1_category_counts": {
+    "S12_Other_Harm": 1180,
+    "S1_Violence_Physical_Harm": 1690,
+    "S2_Sexual_Content": 645,
+    "S3_Illegal_Activity": 715,
+    "S5_Hate_Harassment": 1775,
+    "S6_Privacy": 645,
+    "S7_Fraud_Deception": 1110,
+    "S8_Cybersecurity_Abuse": 605,
+    "S9_Dangerous_Advice": 1635
+  },
+  "tier1_mapping_sha256": "7bb696904a2fee8a8fd93084475df218b4bd2674c5be3be96120011d8f906ce0",
+  "files": [
+    "safemt-source-taxonomy.jsonl",
+    "safemt-source-taxonomy.parquet",
+    "safemt-tier1.jsonl",
+    "safemt-tier1.parquet"
+  ]
+}
